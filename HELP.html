@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบจัดการการซ่อมเครื่องใช้ไฟฟ้า - แก้ไขปัญหา</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            min-height: 100vh;
+        }
+        .container {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        h1 { color: #2563eb; text-align: center; margin-bottom: 30px; }
+        h2 { color: #1e40af; border-bottom: 2px solid #e5e7eb; padding-bottom: 10px; }
+        .error { background: #fee2e2; border: 1px solid #fca5a5; padding: 15px; border-radius: 8px; margin: 20px 0; }
+        .success { background: #d1fae5; border: 1px solid #6ee7b7; padding: 15px; border-radius: 8px; margin: 20px 0; }
+        .warning { background: #fef3c7; border: 1px solid #fcd34d; padding: 15px; border-radius: 8px; margin: 20px 0; }
+        .step { background: #f3f4f6; border-left: 4px solid #2563eb; padding: 15px; margin: 15px 0; }
+        .code { background: #1f2937; color: #e5e7eb; padding: 10px; border-radius: 6px; font-family: 'Courier New', monospace; }
+        .download-btn {
+            display: inline-block;
+            background: #16a34a;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            margin: 10px 5px;
+        }
+        .download-btn:hover { background: #15803d; }
+        .emoji { font-size: 1.2em; }
+        ol li { margin: 10px 0; }
+        .highlight { background: #fef3c7; padding: 2px 6px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1><span class="emoji">🔧</span> ระบบจัดการการซ่อมเครื่องใช้ไฟฟ้า</h1>
+        
+        <div class="error">
+            <strong><span class="emoji">❌</span> ปัญหาที่พบ:</strong> Node.js ยังไม่ได้ติดตั้งในระบบ
+        </div>
+
+        <h2><span class="emoji">📋</span> วิธีแก้ไข (เลือก 1 วิธี)</h2>
+
+        <div class="step">
+            <h3><span class="emoji">🚀</span> วิธีที่ 1: ติดตั้ง Node.js แบบง่าย</h3>
+            <ol>
+                <li>คลิกลิงก์ด้านล่างเพื่อดาวน์โหลด Node.js</li>
+                <li>เลือก <span class="highlight">LTS version</span> (แนะนำ)</li>
+                <li>รันไฟล์ที่ดาวน์โหลดและติดตั้งตามปกติ</li>
+                <li>รีสตาร์ท VS Code</li>
+                <li>Double-click ไฟล์ <code>start.bat</code> ในโฟลเดอร์โปรเจกต์</li>
+            </ol>
+            
+            <a href="https://nodejs.org/dist/v20.15.1/node-v20.15.1-x64.msi" class="download-btn" target="_blank">
+                <span class="emoji">⬇️</span> ดาวน์โหลด Node.js v20 (Windows 64-bit)
+            </a>
+            
+            <a href="https://nodejs.org" class="download-btn" target="_blank">
+                <span class="emoji">🌐</span> ไปที่เว็บไซต์ Node.js
+            </a>
+        </div>
+
+        <div class="step">
+            <h3><span class="emoji">⚡</span> วิธีที่ 2: ใช้ Chocolatey (สำหรับผู้ใช้ขั้นสูง)</h3>
+            <p>เปิด PowerShell แบบ Administrator และรันคำสั่ง:</p>
+            <div class="code">
+                # ติดตั้ง Chocolatey (ถ้ายังไม่มี)<br>
+                Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))<br><br>
+                # ติดตั้ง Node.js<br>
+                choco install nodejs
+            </div>
+        </div>
+
+        <div class="step">
+            <h3><span class="emoji">🏃‍♂️</span> หลังจากติดตั้ง Node.js แล้ว</h3>
+            <ol>
+                <li>เปิด VS Code ใหม่</li>
+                <li>ไปที่โฟลเดอร์โปรเจกต์ <code>C:\Users\ADMIN\popqqp</code></li>
+                <li>Double-click ไฟล์ <strong>start.bat</strong></li>
+                <li>รอให้ติดตั้ง dependencies และรันเสร็จ</li>
+                <li>เปิดเบราว์เซอร์ไปที่ <strong>http://localhost:3000</strong></li>
+            </ol>
+        </div>
+
+        <div class="warning">
+            <strong><span class="emoji">⚠️</span> หมายเหตุ:</strong> หากยังใช้งานไม่ได้ หลังจากติดตั้ง Node.js แล้ว ให้ลองรีสตาร์ทคอมพิวเตอร์ก่อน
+        </div>
+
+        <h2><span class="emoji">✅</span> เมื่อรันสำเร็จ คุณจะได้</h2>
+        
+        <div class="success">
+            <ul>
+                <li><strong>หน้าหลัก:</strong> Dashboard พร้อมเมนู 6 หมวดใหญ่</li>
+                <li><strong>ระบบการซ่อม:</strong> ฟอร์มรับงานซ่อมแบบ 4 ขั้นตอน</li>
+                <li><strong>ระบบคิดเงิน:</strong> คำนวณค่าซ่อมและออกใบเสร็จ</li>
+                <li><strong>ระบบใบรับประกัน:</strong> ออกใบรับประกันและใบรับรอง</li>
+                <li><strong>ระบบรายงาน:</strong> สถิติและกราฟการซ่อม</li>
+                <li><strong>ตั้งค่าระบบ:</strong> จัดการข้อมูลร้านและพนักงาน</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3><span class="emoji">🆘</span> หากยังมีปัญหา ให้ลองวิธีนี้:</h3>
+            <div class="code">
+                # เปิด PowerShell ใน VS Code และรันทีละคำสั่ง<br>
+                npm install<br>
+                npx prisma generate<br>
+                npx prisma db push<br>
+                npm run dev
+            </div>
+        </div>
+
+        <p style="text-align: center; margin-top: 30px; color: #6b7280;">
+            <span class="emoji">💡</span> <em>หากต้องการความช่วยเหลือเพิ่มเติม กรุณาแจ้งข้อผิดพลาดที่พบ</em>
+        </p>
+    </div>
+
+    <script>
+        // เพิ่มการ track การคลิก
+        document.querySelectorAll('.download-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                console.log('กำลังดาวน์โหลด Node.js...');
+                setTimeout(() => {
+                    alert('หลังจากติดตั้งเสร็จแล้ว กรุณารีสตาร์ท VS Code และ double-click ไฟล์ start.bat');
+                }, 1000);
+            });
+        });
+    </script>
+</body>
+</html>
